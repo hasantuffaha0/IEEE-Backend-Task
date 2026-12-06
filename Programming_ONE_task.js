@@ -12,6 +12,5 @@ function repeatLetters(word, number) {
   return result;
 }
 
-// Examples:
 console.log(repeatLetters("Hi", 3));
 console.log(repeatLetters("AB", 2));

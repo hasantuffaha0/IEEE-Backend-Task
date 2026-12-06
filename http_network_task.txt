@@ -1,9 +1,9 @@
 You open Google Chrome → type google.com → press Enter → the website loads.
-### Identify:
+Identify:
 
-- Who is the **client**?
-- Who is the **server**?
-- Who is the **end-user**?
+- Who is the client?
+- Who is the server?
+- Who is the end-user?
 
 answer:
 
@@ -13,10 +13,10 @@ Server: Google's Web Server
 
 End-user: You
 
-### Mention:
+Mention:
 
-- The HTTP **method** used in this case.
-- A suitable **HTTP status code**.
+- The HTTP method used in this case.
+- A suitable HTTP status code
 
 answer:
 
