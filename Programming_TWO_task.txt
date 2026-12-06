@@ -1,0 +1,10 @@
+In programming, what is the part of the code that stores multiple values in an ordered list called?
+1. Integer
+2. Loop
+3. Array
+4. Boolean
+
+
+answer: 
+
+Array
